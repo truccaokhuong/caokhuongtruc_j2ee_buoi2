@@ -1,13 +1,2 @@
-package com.example.demo;
-
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
-
-@SpringBootApplication
-public class DemoApplication {
-
-	public static void main(String[] args) {
-		SpringApplication.run(DemoApplication.class, args);
-	}
-
-}
+// Deprecated legacy file. The application entry point has moved to
+// com.caokhuongtruc.j2ee.bai2.CaokhuongtrucJ2eeBai2Application

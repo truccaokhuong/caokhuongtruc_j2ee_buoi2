@@ -8,11 +8,11 @@
 		<version>4.0.2</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.example</groupId>
-	<artifactId>demo</artifactId>
+	<groupId>com.caokhuongtruc</groupId>
+	<artifactId>caokhuongtruc_j2ee_bai2</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>demo</name>
-	<description>Demo project for Spring Boot</description>
+	<name>caokhuongtruc_j2ee_bai2</name>
+	<description>Caokhuongtruc J2EE Bai 2</description>
 	<url/>
 	<licenses>
 		<license/>

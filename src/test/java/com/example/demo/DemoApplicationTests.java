@@ -1,13 +1,2 @@
-package com.example.demo;
-
-import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
-
-@SpringBootTest
-class DemoApplicationTests {
-
-	@Test
-	void contextLoads() {
-	}
-
-}
+// Deprecated legacy file. The test has moved to
+// com.caokhuongtruc.j2ee.bai2.CaokhuongtrucJ2eeBai2ApplicationTests
